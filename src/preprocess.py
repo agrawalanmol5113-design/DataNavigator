@@ -23,4 +23,5 @@ def preprocess_real_estate_data(csv_path, output_json_path):
 
 if __name__ == "__main__":
     # Ensure your Kaggle CSV is named correctly in your folder!
-    preprocess_real_estate_data("house_price.csv", "clean_listings.json")
+    preprocess_real_estate_data("data/house_price.csv", "data/clean_listings.json")
+
